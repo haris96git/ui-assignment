@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.mobile-sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 1050;
+}
+
+.mobile-sidebar {
+  width: 80%;
+  max-width: 300px;
+  background: #fff;
+  height: 100%;
+  overflow-y: auto;
+  position: relative;
+}
+
+.save-btn {
+  border-radius: 20px;
+  padding: 10px;
+  background-color: transparent;
+  border: 1px solid;
+  font-weight: 500;
+}
+
+.continue-btn {
+  border-radius: 20px;
+  padding: 10px;
+  background-color: #D92C27;
+  border: 1px solid;
+  font-weight: 500;
+  color: #fff;
+}
+
+.loginBtn {
+  width: 300px;
+  background-color: #D92C27;
+  color: #fff;
+  padding: 21px 8px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ant-dropdown-menu {
+  text-align: center;
+}
+
+.ant-dropdown-menu-item:hover {
+  background-color: transparent !important;
+}
+
+.signup {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.thumbnail {
+  font-size: 14px;
+  position: absolute;
+  right: 35px;
+  top: 25px;
+  background-color: #fff;
+  padding: 5px 8px;
+  border-radius: 6px;
+}
